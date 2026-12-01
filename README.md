@@ -1,5 +1,6 @@
 # Aeropendulum Control System
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24724873.svg)](https://doi.org/10.5281/zenodo.24724873)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--1625--949X-A6CE39)](https://orcid.org/0009-0006-1625-949X)
 **Undergraduate graduation project | University of Aleppo | 2024–2025**
 
 **Author:** Jalal Zaitoun  
