@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+doi: "10.5281/zenodo.24724873"
 message: "If you use this project archive, please cite it using the metadata below."
 title: "Aeropendulum Control System"
 type: software
