@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<defs><marker id="blue" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#176b98"/></marker><marker id="red" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#b64d36"/></marker><marker id="green" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#137a65"/></marker><marker id="gray" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1440" height="920" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#182a3a">
+<text x="64" y="60" font-size="19" font-weight="bold" fill="#176b98" letter-spacing="3">AEROPENDULUM  /  HARDWARE ARCHITECTURE</text>
+<text x="64" y="110" font-size="38" font-weight="bold">Control box &amp; external interfaces</text>
+<text x="64" y="146" font-size="19" fill="#526779">Arduino-based closed-loop PID prototype | Functional diagram, not an as-built wiring schematic</text>
+<rect x="64" y="184" width="860" height="565" rx="20" fill="#f7fafc" stroke="#b8cbd8" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="88" y="219" font-size="19" font-weight="bold" fill="#526779">CONTROL BOX — LOGICAL GROUPING</text>
+<rect x="979" y="184" width="397" height="565" rx="20" fill="#f7fafc" stroke="#b8cbd8" stroke-width="2"/>
+<text x="1003" y="219" font-size="19" font-weight="bold" fill="#526779">EXTERNAL PLANT</text>
+<!-- controller -->
+<rect x="103" y="266" width="350" height="190" rx="12" fill="#e6f4fb" stroke="#176b98" stroke-width="2"/>
+<text x="128" y="304" font-size="27" font-weight="bold">Arduino Uno</text>
+<text x="128" y="334" font-size="19">PID control • 15 ms nominal</text>
+<text x="128" y="370" font-size="18" fill="#176b98">D3  /  encoder A (interrupt)</text>
+<text x="128" y="398" font-size="18" fill="#176b98">D7  /  encoder B (direction)</text>
+<text x="128" y="426" font-size="18" fill="#176b98">D9  /  ESC command</text>
+<!-- esc -->
+<rect x="623" y="266" width="259" height="145" rx="12" fill="#fff0e9" stroke="#b64d36" stroke-width="2"/>
+<text x="646" y="306" font-size="26" font-weight="bold">30 A ESC</text>
+<text x="646" y="338" font-size="18">Motor drive</text>
+<text x="646" y="367" font-size="17">12 V DC input</text>
+<path d="M453 335H615" fill="none" stroke="#176b98" stroke-width="4" marker-end="url(#blue)"/>
+<text x="538" y="322" text-anchor="middle" font-size="16" fill="#176b98">D9 signal</text>
+<!-- motor -->
+<rect x="1018" y="266" width="319" height="145" rx="12" fill="#fff0e9" stroke="#b64d36" stroke-width="2"/>
+<text x="1041" y="306" font-size="24" font-weight="bold">A2212 BLDC</text>
+<text x="1041" y="338" font-size="20">1500 KV</text>
+<text x="1041" y="367" font-size="18">Motor + propeller</text>
+<path d="M882 335H1010" fill="none" stroke="#b64d36" stroke-width="4" marker-end="url(#red)"/>
+<text x="950" y="321" text-anchor="middle" font-size="14" fill="#b64d36">3-phase</text>
+<!-- supplies -->
+<rect x="103" y="505" width="350" height="127" rx="12" fill="#fff" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="128" y="542" font-size="23" font-weight="bold">5 V logic supply</text>
+<text x="128" y="574" font-size="17">Encoder operated at 5 V</text>
+<text x="128" y="600" font-size="16" fill="#64748b">Source / Arduino feed unverified</text>
+<path d="M277 505V464" stroke="#64748b" stroke-width="3" stroke-dasharray="7 5" fill="none" marker-end="url(#gray)"/>
+<rect x="623" y="505" width="259" height="127" rx="12" fill="#fff0e9" stroke="#b64d36" stroke-width="2"/>
+<text x="646" y="544" font-size="23" font-weight="bold">12 V DC supply</text>
+<text x="646" y="575" font-size="17">ESC power branch</text>
+<text x="646" y="601" font-size="16" fill="#8b473a">Current rating unknown</text>
+<path d="M753 505V419" stroke="#b64d36" stroke-width="4" fill="none" marker-end="url(#red)"/>
+<text x="765" y="466" font-size="16" fill="#b64d36">+12 V / return</text>
+<!-- pendulum and encoder -->
+<rect x="1018" y="450" width="319" height="90" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="1041" y="486" font-size="23" font-weight="bold">Pendulum arm</text>
+<text x="1041" y="514" font-size="17">Angular motion</text>
+<path d="M1177 411V442" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#gray)"/>
+<rect x="1018" y="580" width="319" height="127" rx="12" fill="#e4f4ee" stroke="#137a65" stroke-width="2"/>
+<text x="1041" y="615" font-size="22" font-weight="bold">OPKON PRI 50AR8</text>
+<text x="1041" y="642" font-size="18">1024 P/R • push-pull</text>
+<text x="1041" y="670" font-size="17">A/B feedback • 5 V</text>
+<path d="M1177 540V572" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#gray)"/>
+<!-- route signal feedback around bottom, separate supply -->
+<path d="M1018 615H955V680H82V386H95" stroke="#137a65" stroke-width="4" fill="none" marker-end="url(#green)"/>
+<rect x="333" y="665" width="382" height="30" rx="5" fill="#f7fafc"/>
+<text x="524" y="686" text-anchor="middle" font-size="18" font-weight="bold" fill="#137a65">A → D3  /  B → D7 (feedback)</text>
+<path d="M453 603H480V719H1177V715" stroke="#64748b" stroke-width="3" stroke-dasharray="7 5" fill="none" marker-end="url(#gray)"/>
+<text x="690" y="710" text-anchor="middle" font-size="16" fill="#64748b">5 V + GND to encoder (source not established)</text>
+<!-- note panel -->
+<rect x="64" y="775" width="1312" height="110" rx="12" fill="#eef3f7"/>
+<text x="88" y="808" font-size="18" font-weight="bold">Interface notes</text>
+<text x="88" y="837" font-size="17">Signal ground reference must be compatible/shared for direct non-isolated interfaces; actual grounding and BEC wiring are unverified.</text>
+<text x="88" y="864" font-size="17">Do not apply 12 V to Arduino I/O or the 5 V rail. Verify supply current, protection, logic levels and ESC wiring before energizing.</text>
+</g></svg>
