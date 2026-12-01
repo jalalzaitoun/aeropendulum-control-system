@@ -111,6 +111,25 @@ docs/              Arabic report, English abstract and hardware notes
 
 [Original graduation-project report (Arabic, PDF)](docs/graduation-project-ar.pdf)
 
+## References
+
+The following two publications are listed in the original graduation-project report (p. 31). Bibliographic details and publisher links have been completed using the original publication records.
+
+1. Ahmed, A. K., & Al-Khazraji, H. (2023). Optimal Control Design for Propeller Pendulum Systems Using Gorilla Troops Optimization. *Journal Européen des Systèmes Automatisés*, 56(4), 575–582. [https://doi.org/10.18280/jesa.560407](https://doi.org/10.18280/jesa.560407)
+2. Al-Qassar, A. A., Al-Dujaili, A. Q., Hasan, A. F., Humaidi, A. J., Ibraheem, I. K., & Azar, A. T. (2021). Stabilization of Single-Axis Propeller-Powered System for Aircraft Applications Based on Optimal Adaptive Control Design. *Journal of Engineering Science and Technology*, 16(3), 1851–1869. [Publisher PDF](https://jestec.taylors.edu.my/Vol%2016%20issue%203%20June%202021/16_3_1.pdf)
+
+These references provide background on propeller-pendulum dynamics, controller design, and robust control. The optimization algorithms studied in these publications are not claimed as implementations in this repository. The original report also contains in-text reference numbers beyond its two listed entries; those missing bibliographic entries have not been reconstructed.
+
+## How to cite this project
+
+If you use or refer to the project code, documentation, or experimental material, please cite the repository using the metadata in [CITATION.cff](CITATION.cff). GitHub also provides APA and BibTeX citation formats through **Cite this repository**.
+
+Suggested citation for the graduation project archive:
+
+> Zaitoun, J. (n.d.). *Aeropendulum Control System* [Undergraduate graduation project repository, academic year 2024–2025, University of Aleppo]. GitHub. https://github.com/jalalzaitoun/aeropendulum-control-system
+
+This citation identifies the project archive, not a peer-reviewed journal article. For reproducible reuse, record the exact Git commit used. Please also cite the relevant original publications when discussing their models or methods.
+
 ## Status and attribution
 
 This is an archive of undergraduate project material, not a peer-reviewed publication. The archived source files have not been independently compiled or executed during repository preparation. A third-party ESC library is referenced but not bundled. Some firmware comments appear to originate from an educational template; its original attribution and reuse terms should be confirmed before public distribution. No open-source license is asserted in this archive. Review permissions and personal information before making the repository public.

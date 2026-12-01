@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this project archive, please cite it using the metadata below."
+title: "Aeropendulum Control System"
+type: software
+authors:
+  - family-names: Zaitoun
+    given-names: Jalal
+repository-code: "https://github.com/jalalzaitoun/aeropendulum-control-system"
+url: "https://github.com/jalalzaitoun/aeropendulum-control-system"
+abstract: >-
+  Source code, simulation models, technical documentation and experimental
+  demonstrations from an undergraduate graduation project at the University of
+  Aleppo (academic year 2024–2025), supervised by Dr. Mohammad Al-Haddad.
+  The archive documents nonlinear aeropendulum modeling, PID hardware experiments,
+  and simulation studies of LQI and sliding mode control.
+  It is not a peer-reviewed publication.
+keywords:
+  - aeropendulum
+  - nonlinear control
+  - PID control
+  - LQI
+  - sliding mode control
+  - MATLAB
+  - Simulink
+  - Arduino
