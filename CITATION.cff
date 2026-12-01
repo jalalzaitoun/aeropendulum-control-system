@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Zaitoun
     given-names: Jalal
+    orcid: "https://orcid.org/0009-0006-1625-949X"
 repository-code: "https://github.com/jalalzaitoun/aeropendulum-control-system"
 url: "https://github.com/jalalzaitoun/aeropendulum-control-system"
 abstract: >-
